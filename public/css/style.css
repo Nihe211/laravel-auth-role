@@ -1,0 +1,77 @@
+/* =========================================
+   GLOBAL STYLES & BACKGROUND GRADIENT
+   ========================================= */
+body {
+    /* Gradient Sky: Bầu trời trong xanh thanh mát */
+    background: linear-gradient(135deg, #0072ff 0%, #00c6ff 100%);
+    min-height: 100vh;
+    background-attachment: fixed; 
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+/* =========================================
+   GLASSMORPHISM CHO CÁC KHỐI CARD
+   ========================================= */
+.card {
+    border: none !important;
+    border-radius: 16px !important;
+    /* Làm nền thẻ card hơi trong suốt để lộ màu gradient phía dưới */
+    background-color: rgba(255, 255, 255, 0.85) !important; 
+    backdrop-filter: blur(10px); /* Hiệu ứng kính mờ */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4), 0 2px 6px rgba(0, 0, 0, 0.02) !important;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Hiệu ứng nổi lên khi hover chuột vào Card (dùng cho Dashboard) */
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.08), 0 4px 10px rgba(0, 0, 0, 0.04) !important;
+}
+
+/* Tắt hiệu ứng hover cho bảng bên trong card để tránh bị rối */
+.card .table-hover tbody tr:hover {
+    background-color: rgba(0, 0, 0, 0.03);
+}
+
+/* =========================================
+   NAVBAR (THANH ĐIỀU HƯỚNG)
+   ========================================= */
+.navbar {
+    /* Chuyển sang dạng kính mờ sáng màu */
+    background-color: rgba(255, 255, 255, 0.65) !important;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+/* =========================================
+   NÚT BẤM (BUTTONS) & INPUTS
+   ========================================= */
+.btn {
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn:active {
+    transform: scale(0.95); /* Hiệu ứng lún xuống khi click */
+}
+
+.form-control, .form-select {
+    border-radius: 8px;
+    border: 1px solid #dee2e6;
+    padding: 0.6rem 1rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-control:focus, .form-select:focus {
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.15);
+}
+
+/* Căn chỉnh lại cái thông báo tắt tự động cho bo góc mượt hơn */
+.auto-close-alert {
+    border-radius: 12px;
+    border: none;
+}
